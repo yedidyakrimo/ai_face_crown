@@ -1,0 +1,51 @@
+# AI Crown Overlay Configuration File
+
+# Crown settings
+crown:
+  width: 500
+  height: 300
+  num_peaks: 5
+  enable_glow: true  # Enable glow effect around crown
+
+# Face tracking settings
+face_tracking:
+  min_face_detection_confidence: 0.5
+  min_face_presence_confidence: 0.5
+  min_tracking_confidence: 0.5
+  max_faces: 3  # Support multiple faces
+  crown_offset_ratio: 0.12  # 12% of face height above forehead
+  reference_face_width: 150.0  # Reference width for scaling
+  min_scale: 0.3
+  max_scale: 3.0
+
+# Smoothing settings
+smoothing:
+  enabled: true
+  alpha: 0.7  # Smoothing factor (0-1, higher = more smoothing)
+  min_rotation_threshold: 0.5  # Only rotate if angle > this
+
+# Performance settings
+performance:
+  enable_caching: true
+  cache_size: 50  # Number of cached transformations
+  target_fps: 30
+  frame_skip: 0  # Skip frames for lower CPU (0 = no skip)
+
+# Video settings
+video:
+  camera_index: 0
+  mirror_effect: true
+  show_fps: true
+  show_debug_info: false
+
+# Recording settings
+recording:
+  codec: "mp4v"  # or "XVID"
+  default_fps: 30.0
+
+# Logging settings
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "logs/crown_overlay.log"
+  console: true
+
